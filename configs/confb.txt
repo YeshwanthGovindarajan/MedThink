@@ -1,0 +1,31 @@
+lora_config = LoraConfig(
+    r=64,
+    lora_alpha=64,
+    target_modules=["q_proj", "k_proj", "v_proj", "o_proj","gate_proj", "up_proj", "down_proj"],
+    lora_dropout=0.05,
+    bias="none",
+    task_type=TaskType.CAUSAL_LM
+)
+
+sft_config = SFTConfig(
+    output_dir=None,                      # ❌ No local output
+    push_to_hub=True,                     # ✔ Enable Hub uploads
+    hub_model_id="Yeshwanth-03-06-2004/meditron7Bconfb",
+    hub_strategy="end",                   # ✔ Only push final model
+    max_length=2048,
+    dataset_text_field="text",
+    num_train_epochs=1,
+    per_device_train_batch_size=4,
+    gradient_accumulation_steps=4,
+    report_to=["wandb"],
+    run_name="meditron-7b-lora-medical-1",
+    learning_rate=1.5e-4,
+    lr_scheduler_type="cosine",
+    warmup_ratio=0.05,
+    bf16=True,
+    logging_steps=20,
+    save_strategy="no",                   # ❌ Do NOT save checkpoints
+)
+
+0.71117795
+0.7182329

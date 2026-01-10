@@ -1,0 +1,36 @@
+{
+  "os": "Linux-6.6.105+-x86_64-with-glibc2.35",
+  "python": "CPython 3.12.12",
+  "startedAt": "2025-11-25T21:44:48.728211Z",
+  "program": "Untitled3.ipynb",
+  "codePath": "Untitled3.ipynb",
+  "email": "ygovinda@andrew.cmu.edu",
+  "root": "/content/drive/MyDrive/LLM/project",
+  "host": "59f53d8ad0fc",
+  "executable": "/usr/bin/python3",
+  "colab": "https://colab.research.google.com/notebook#fileId=1umu6rpciDUaS379jUqSVfuufzxfsNdbJ",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "253055008768",
+      "used": "55128866816"
+    }
+  },
+  "memory": {
+    "total": "89629220864"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA A100-SXM4-40GB",
+      "memoryTotal": "42949672960",
+      "cudaCores": 6912,
+      "architecture": "Ampere",
+      "uuid": "GPU-c4a25223-f4ba-5aaf-34e7-8d9519a4c3aa"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "og8eoc3r1l1llx4xb72sqpp77cgd9shs"
+}
